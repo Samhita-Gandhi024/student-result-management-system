@@ -1,0 +1,15 @@
+Name:Rahul
+Physics marks:78
+Chemistry marks:89
+Maths marks:85
+--------------------------------------------------
+Name:Pratik
+Physics marks:77
+Chemistry marks:78
+Maths marks:88
+--------------------------------------------------
+Name:Riya
+Physics marks:78
+Chemistry marks:56
+Maths marks:89
+--------------------------------------------------
